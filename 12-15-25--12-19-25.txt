@@ -1,0 +1,26 @@
+12/15/2025
+
+Helped Danny turn on his Wifi and reboot router
+ -also relayed information for AIO quote
+
+Reset 365 pw for Darrell due to likely BEC and manually moved contents from deleted items 
+into is inbox and helped him sign into Outlook on his phone
+
+Remotely accessed 7 PC's for Jennifer to check Windows 11 compatibility and relayed the report to her 
+with quote for replacements
+
+Diagnosed issue regarding Ann's e-mail domain (likely multiple DMARCs due to recent DNS host change)
+
+Transferred data from Op2 for Dental Professionals to new Dell
+  -also finished up with another PC for them and took inventory for order
+
+Performed data transfer and Windows OS upgrade for Tim
+  -got external USB HDD enclosure approved
+
+Researched payment link situation for Robin
+
+Helped Francine access qb content regarding specific accounts on the web
+
+Sent e-mail out regarding recent rise in BEC and our offer for Huntress
+
+Looked into potential spoofing issue for Chris
